@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusPulse — Student Resource & Campus Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#top" class="brand">Campus<span>Pulse</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#notes">Notes</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#contribute">Contribute</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="badge">IWT Student Portal • Semester Hub</p>
+        <h1>Study notes, lab schedules, and campus updates in one place.</h1>
+        <p class="hero-subtitle">
+          Browse subject summaries, track upcoming deadlines, and share helpful resources with your classmates.
+        </p>
+        <div class="hero-actions">
+          <a href="#notes" class="btn btn-primary">Explore Notes</a>
+          <a href="#contribute" class="btn btn-secondary">Share a Resource</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Study Notes & Resources -->
+    <section id="notes" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Study Notes</h2>
+          <p>Organized by core subjects for quick revision before labs and exams.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <span class="tag">Web Tech</span>
+            <h3>HTML5 &amp; CSS3 Layout Guide</h3>
+            <p>Semantic tags, Flexbox vs. CSS Grid patterns, and responsive media query checklists.</p>
+            <a href="#contribute" class="card-link">View / Request PDF &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="tag">Databases</span>
+            <h3>SQL Joins &amp; Normalization</h3>
+            <p>Clear examples of 1NF–3NF, ER diagram tips, and common query patterns for lab tests.</p>
+            <a href="#contribute" class="card-link">View / Request PDF &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="tag">Core CS</span>
+            <h3>Data Structures Cheat Sheet</h3>
+            <p>Time and space complexity summary for arrays, linked lists, trees, and sorting algorithms.</p>
+            <a href="#contribute" class="card-link">View / Request PDF &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming Schedule -->
+    <section id="schedule" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Upcoming Classes &amp; Deadlines</h2>
+          <p>Key academic dates and lab sessions for the week.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th scope="col">Date</th>
+                <th scope="col">Subject / Event</th>
+                <th scope="col">Room / Mode</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Thu, Dec 17</td>
+                <td>IWT Lab — Responsive Portfolio Review</td>
+                <td>Lab 204</td>
+                <td><span class="status status-open">Upcoming</span></td>
+              </tr>
+              <tr>
+                <td>Mon, Dec 21</td>
+                <td>DBMS Mini-Project Schema Submission</td>
+                <td>Portal Upload</td>
+                <td><span class="status status-due">Due Soon</span></td>
+              </tr>
+              <tr>
+                <td>Wed, Dec 23</td>
+                <td>Peer Study Group — Exam Problem Solving</td>
+                <td>Seminar Hall B</td>
+                <td><span class="status status-open">Open</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contribute / Contact Form -->
+    <section id="contribute" class="section">
+      <div class="container form-container">
+        <div class="section-header">
+          <h2>Contribute a Note or Ask a Question</h2>
+          <p>Submit a topic request or resource link for the class hub.</p>
+        </div>
+
+        <form class="resource-form" action="#" method="post">
+          <div class="form-group">
+            <label for="student-name">Your Name</label>
+            <input type="text" id="student-name" name="student_name" placeholder="e.g., Aarav Sharma" required />
+          </div>
+
+          <div class="form-group">
+            <label for="student-email">College Email</label>
+            <input type="email" id="student-email" name="student_email" placeholder="aarav@college.edu" required />
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="iwt">Internet &amp; Web Technologies</option>
+              <option value="dbms">Database Management Systems</option>
+              <option value="dsa">Data Structures &amp; Algorithms</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="details">Notes / Message</label>
+            <textarea id="details" name="details" rows="4" placeholder="Share a summary, link, or question..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Submit Resource</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 CampusPulse — Built for Internet &amp; Web Technologies Coursework.</p>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+</body>
+</html>
